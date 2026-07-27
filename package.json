@@ -1,6 +1,6 @@
 {
   "name": "nilgpt",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "main": "expo-router/entry",
   "private": true,
   "scripts": {
@@ -10,7 +10,8 @@
     "android": "expo run:android",
     "ios:prod": "expo run:ios --device --no-build-cache --no-bundler --configuration Release",
     "lint": "expo lint",
-    "build:ios": "eas build --local --profile production --platform ios"
+    "build:ios": "eas build --local --profile production --platform ios",
+    "build:ios:dev": "eas build --local --profile development --platform ios"
   },
   "dependencies": {
     "@backpackapp-io/react-native-toast": "^0.15.0",
