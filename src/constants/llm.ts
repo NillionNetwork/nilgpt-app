@@ -2,20 +2,12 @@ import type { TPersona } from '@/types/chat';
 
 export const LLM = {
   gemma: {
-    model: 'google/gemma-3-27b-it',
-    infoLink: 'https://huggingface.co/google/gemma-3-27b-it',
-  },
-  gpt: {
-    model: 'openai/gpt-oss-20b',
-    infoLink: 'https://huggingface.co/openai/gpt-oss-20b',
-  },
-  llama: {
-    model: 'meta-llama/Llama-3.1-8B-Instruct',
-    infoLink: 'https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct',
+    model: 'google/gemma-4-26B-A4B-it',
+    infoLink: 'https://huggingface.co/google/gemma-4-26B-A4B-it',
   },
 } as const;
 
-export const DEFAULT_MODEL = LLM.gpt.model;
+export const DEFAULT_MODEL = LLM.gemma.model;
 
 export const PROMPT_SUGGESTIONS: Record<
   TPersona,
